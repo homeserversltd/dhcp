@@ -1,3 +1,11 @@
+> [!NOTE]
+> **Founders Edition (Legacy) — Superseded by Sovereign 3**
+>
+> This repository is part of the original **HOMESERVER Founders Edition** stack and has been superseded by **Sovereign 3**.
+>
+> **Current Sovereign 3 replacement:** [Caduceus](https://github.com/HOMESERVERSLTD/caduceus) and [Coronatio](https://github.com/HOMESERVERSLTD/coronatio) on Sovereign 3.
+> Learn more at **[arpaservers.com](https://arpaservers.com)**.
+
 # DHCP Premium Tab
 
 **Disclaimer:** This software is provided in pre-release form "as is" and "as available," without warranty of any kind. It may not operate correctly, may corrupt or delete data, and is not intended for production use. You use it at your own risk.
